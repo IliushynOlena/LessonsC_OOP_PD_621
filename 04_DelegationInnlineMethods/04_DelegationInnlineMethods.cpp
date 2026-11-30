@@ -12,6 +12,7 @@ class Human
     string name;
     int age;
     int weight;
+
    static int count_humans;
 public:
     static int getCount()
@@ -25,9 +26,10 @@ public:
         weight = 0;
     }
     //список ініціалізаторів
-    //Human() :name{ "no name" }, age{ 0 }, weight{ 0 }
-   Human() :name("no name"), age(0), weight(0) { count_humans++; }
-    Human(string name) :Human()
+    Human() :name{ "no name" }, age{ 0.33 }, weight{ 0 } {}
+
+  Human() :name("no name"), age(0.33), weight(0)  { count_humans++; }
+  explicit   Human(int name) :Human()
     {
         this->name = name;
         // age = 0;
@@ -47,8 +49,18 @@ public:
         //this->age = age;
         this->weight = weight;
     }
-    void Print()
+    void Print()const
     {
+        this->age = 100;
+        int a = 5;
+        a++ ;
+        a++ ;
+        a++ ;
+        a++ ;
+
+        ++a;
+        cout << a << endl;
+       
         cout << "Name : " << name << endl;
         cout << "Age : " << age << endl;
         cout << "Weight : " << weight << endl;
@@ -68,11 +80,15 @@ int main()
     Human h1;    
     h1.Print();
    
+   
     cout << "Count humans : "<< h1.getCount() << endl;
 
     Human h2("Oleg");
     h2.Print();
     cout << "Count humans : " << h2.getCount() << endl;
+
+
+    Human test(100000);
 
 
     Human h3("Ivan", 17);
@@ -84,13 +100,13 @@ int main()
 
 
 
-    Human h4("Mukola", 47, 89);
+ /*   Human h4("Mukola", 47, 89);
     h4.Print();
     cout << "Count humans : " << h4.count_humans << endl;
 
 
     Human::count_humans = 0;
-    cout << "Count humans : " << Human::count_humans << endl;
+    cout << "Count humans : " << Human::count_humans << endl;*/
 
 
 

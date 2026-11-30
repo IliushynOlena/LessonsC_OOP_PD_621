@@ -91,6 +91,13 @@ class Train {
 	string model;
 	Vagon* vagons;
 	int countVagons;
+	Train() = default;//Train() {}
+	~Train() {}
+	Train(const Train& other) = delete;
+	void operator=() {}
+}
+
+	//void Show() = default;
 };
 int main()
 {

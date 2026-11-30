@@ -1,5 +1,7 @@
 #include <iostream>
 #include <list>
+#include <vector>
+#include <stack>
 #include <iomanip>
 using namespace std;
 
@@ -36,6 +38,23 @@ bool CompareBookByPages(const Book& b1, const Book& b2) {
 }
 int main()
 {
+	int a = 5;
+
+	float b = 3.14;
+
+	int* pa = &a;
+
+	float* pb = &b;
+
+	list<int> l;
+
+	list<int>::iterator pointer;
+	vector<int>::iterator i;
+
+
+
+
+
 	list<Book> library;
 	library.push_back(Book{ "Kolobok", "Folclore", 20 });
 	library.assign({

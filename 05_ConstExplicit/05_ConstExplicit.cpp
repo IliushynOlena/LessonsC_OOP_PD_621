@@ -168,8 +168,25 @@ public:
     }
     void PrintBookAnyAuthor(string a){}
 };
+class Test
+{
+    Test() = default;//Test() Test() {}
+    Test(const Test& other)
+    {
+
+    }
+    void operator =(){}
+    ~Test()
+    {
+
+    }
+    void Print() = default;
+};
 int main()
 {
+    Array a(15);
+
+    Array a2 = 5000;
     
     //Print("khsfjksdd");
     //Print(77);

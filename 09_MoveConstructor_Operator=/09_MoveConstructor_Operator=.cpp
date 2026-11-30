@@ -10,7 +10,7 @@ class MyClass
 	//operator =
 };
 
-Library TestLibrary(Library& lib)
+Library TestLibrary(Library lib)
 {
 	Library temp;
 	return lib;

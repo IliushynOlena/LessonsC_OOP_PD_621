@@ -153,8 +153,22 @@ int main()
 	{
 		cout << ex.what() << endl;
 	}
+	catch (exception ex)
+	{
+		cout << ex.what() << endl;
+	}
+	catch (...)
+	{
+
+	}
 
 	
+
+	int a = 5;
+	a = 55;
+
+	int b;
+	b = 10;
 
 
 
